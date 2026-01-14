@@ -1,0 +1,5 @@
+{
+  "name": "ZenTodo - Modern Task Manager",
+  "description": "A clean, modern, and responsive todo application with persistent storage and task statistics.",
+  "requestFramePermissions": []
+}
